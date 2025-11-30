@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+clickhouse-connect
+skl2onnx
+onnxruntime
+onnxmltools

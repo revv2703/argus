@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: argus
+
+
+server:
+  port: 8090
+
+argus:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    application-id: ${KAFKA_APP_ID:argus-v1}
+    input-topic: ${KAFKA_INPUT_TOPIC:mvp.public.transactions}
+    fraud-topic: ${KAFKA_FRAUD_TOPIC:fraud_alerts}
+    lake-topic: ${KAFKA_LAKE_TOPIC:lake_sink}
